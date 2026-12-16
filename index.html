@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f1">
+  <meta name="description" content="一封跨越距離的生日來信，和一片只為你點亮的星空。">
+  <title>給 10 的生日星際郵包</title>
+  <link rel="icon" href="./assets/star.svg?v=mail14" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=mail14">
+  <link rel="stylesheet" href="./pink-theme.css?v=mail14">
+  <link rel="stylesheet" href="./gate.css?v=mail14">
+  <script defer src="./particles.js?v=mail14"></script>
+  <script defer src="./gate.js?v=mail14"></script>
+</head>
+<body class="waiting">
+  <div class="sky" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient-effects" aria-hidden="true"><i class="shooting-star meteor-one"></i><i class="shooting-star meteor-two"></i></div>
+  <header class="masthead">
+    <a class="brand" href="#" aria-label="回到首頁"><span class="brand-star">✺</span> LITTLE ORBIT <span class="brand-note">星際郵務所</span></a>
+    <button id="sound" class="sound" aria-pressed="true" aria-controls="music-panel" title="關閉背景音樂">♫ <span>關閉生日歌</span></button>
+  </header>
+  <span id="music-hint" class="music-hint" role="status" hidden></span>
+  <aside id="music-panel" class="music-panel" aria-label="生日歌播放器" hidden>
+    <div class="music-heading"><span>♫ 給你一首生日歌</span><div class="music-tools"><button id="toggle-music" aria-label="播放生日歌">▶</button><button id="minimize-music" aria-label="收起播放器" aria-expanded="true">−</button><button id="close-music" aria-label="關閉生日歌">×</button></div></div>
+    <div id="music-player"></div>
+    <button id="play-music" class="player-play">▶ 點我播放，開啟聲音</button>
+    <p id="music-status" aria-live="polite">若沒有聲音，請點播放器的播放鍵。</p>
+    <a id="music-link" target="_blank" rel="noopener noreferrer">觀看 B 站原影片 ↗</a>
+  </aside>
+  <main id="main">
+    <section class="scene intro" id="scene-0" aria-labelledby="intro-title">
+      <div class="eyebrow"><span class="status-dot"></span> A SPECIAL DELIVERY · <span data-date>2026.12.20</span></div>
+      <h1 id="intro-title">有一份來自遠方的<span>小小心意<span class="title-spark">✧</span></span></h1>
+      <p class="subtitle">越過日常，穿過星光。<br>這一次，宇宙的收件人是你。</p>
+      <div class="parcel-stage">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="floating-star star-a">✦</span><span class="floating-star star-b">✧</span><span class="floating-star star-c">✺</span>
+        <span class="orbit-label">SOMEWHERE UNDER THE SAME SKY</span>
+        <button class="envelope" id="envelope" aria-label="拆開生日郵包">
+          <span class="mail-stripe"></span><span class="stamp">✦<small>BIRTHDAY<br>POST</small></span>
+          <span class="postmark">SPECIAL DELIVERY<br>20 DEC 2026</span>
+          <span class="envelope-to">TO / 收件人</span><span class="recipient" data-name>10</span>
+          <span class="envelope-bottom">一份只寄給你的星光 <span>↗</span></span>
+          <span class="seal">♥</span>
+        </button>
+        <span class="parcel-caption">NO. 010 &nbsp; / &nbsp; HANDLE WITH LOVE</span>
+      </div>
+      <div id="clock" role="timer" aria-label="距離拆信時間"><span><b>--</b>天</span><span><b>--</b>時</span><span><b>--</b>分</span><span><b>--</b>秒</span></div>
+      <p id="notice" role="status">正在核對星際郵局的時間…</p>
+      <button class="primary" id="open" hidden>拆開這份小小的遠方 <span>↗</span></button>
+      <p class="micro" id="patience">不用趕時間，今天的星星都在等你。</p>
+      <button class="text-button" id="return-letter" hidden>你的生日星空還亮著，去看看 →</button>
+    </section>
+
+    <section class="scene" id="scene-1" aria-labelledby="memory-title" hidden>
+      <div class="eyebrow">01 / A FEW LITTLE MEMORIES</div>
+      <h2 id="memory-title" tabindex="-1">有些小事，<em>一直記得。</em></h2>
+      <p class="subtitle">輕輕翻開一頁，看看裡面藏著什麼。</p>
+      <div class="inside-envelope"><span>✧ 信封內側的小字</span><p id="envelope-surprise"></p></div>
+      <div class="memory-grid" id="memories"></div>
+      <p class="micro" id="memory-progress" aria-live="polite">三顆星，三份關於你的片刻。</p>
+      <button class="primary" data-next="2">接下來，輪到你的願望 <span>→</span></button>
+    </section>
+
+    <section class="scene wish-scene" id="scene-2" aria-labelledby="wish-title" hidden>
+      <div class="eyebrow">02 / MAKE A LITTLE WISH</div>
+      <h2 id="wish-title" tabindex="-1">把願望，<em>交給今晚。</em></h2>
+      <p class="subtitle">閉上眼睛也可以，不說出來也可以。</p>
+      <div class="cake-stage" aria-label="一塊有生日蠟燭的小蛋糕" role="img">
+        <div class="cake-halo"></div><div class="candle"><span class="wick"></span><span class="flame"></span><span class="candle-smoke"></span></div>
+        <div class="cake"><div class="icing"></div><i></i><i></i><i></i><span>FOR YOU</span></div><div class="plate"></div>
+        <span class="cake-star one">✦</span><span class="cake-star two">✧</span>
+      </div>
+      <label class="wish-label" for="wish">寫一個願望，或悄悄放在心裡</label>
+      <input id="wish" type="text" maxlength="120" placeholder="希望新的一歲……" autocomplete="off">
+      <p class="micro">願望不會傳送給任何人，只留在這台裝置。</p>
+      <button class="primary" id="blow">許好願了，熄滅蠟燭 <span>✧</span></button>
+      <p id="wish-response" class="wish-response" aria-live="polite" hidden>願你心裡的那件小事，慢慢成真。</p>
+      <button class="primary" id="after-wish" data-next="3" hidden>接住你的十份祝福 <span>→</span></button>
+    </section>
+
+    <section class="scene" id="scene-3" aria-labelledby="stars-title" hidden>
+      <div class="eyebrow">03 / TEN WISHES, JUST FOR YOU</div>
+      <h2 id="stars-title" tabindex="-1">十顆星，<em>都為你亮起。</em></h2>
+      <p class="subtitle">每一束光裡，都裝著一句想送你的話。</p>
+      <div class="constellation" id="constellation"><svg viewBox="0 0 800 340" preserveAspectRatio="none" aria-hidden="true"><path d="M80 210 176 95 296 153 384 55 480 137 584 65 720 161 624 265 432 257 240 282 296 153 M480 137 432 257"/></svg></div>
+      <div class="star-message" aria-live="polite"><span id="star-number">✦</span><p id="star-message">輕點星星，收下一份祝福。</p></div>
+      <p class="micro" id="star-progress">已收藏 0 / 10 份祝福 · 隨時都可以繼續</p>
+      <p id="all-stars-surprise" class="all-stars-surprise" role="status" hidden></p>
+      <button class="primary" data-next="4">最後，還有一封信 <span>→</span></button>
+    </section>
+
+    <section class="scene letter-scene" id="scene-4" aria-labelledby="letter-title" hidden>
+      <div class="eyebrow">04 / FROM MY LITTLE CORNER OF THE WORLD</div>
+      <h2 id="letter-title" tabindex="-1">隔著距離，<em>也想好好祝福你。</em></h2>
+      <article class="letter"><div class="letter-top"><span>給 <span data-name></span> 的一封信</span><span>✺</span></div><h3 id="salutation"></h3><div id="letter-body"></div><button class="letter-reveal" id="reveal">最後，還有一句話 ↗</button><p id="last-line" hidden></p><div class="signature"><button id="signature" class="signature-name" aria-expanded="false" aria-controls="signature-surprise" title="輕點署名，還有一點小驚喜"></button><small data-date></small></div><p id="signature-surprise" class="signature-surprise" role="status" hidden></p></article>
+      <div class="final-actions"><button class="primary" id="save-card">保存生日紀念卡 <span>↓</span></button><button class="text-button" id="replay">重新拆一次 ↻</button></div>
+      <p class="micro" id="save-status" aria-live="polite">如果願意，就回到聊天裡，告訴我你最喜歡哪顆星。</p>
+      <button class="text-button" id="show-card">看看紀念卡 →</button>
+    </section>
+    <noscript><p class="noscript">請開啟 JavaScript 來拆開郵包。</p></noscript>
+  </main>
+  <footer><span>A LITTLE CLOSER, EVEN FROM AFAR</span><nav id="steps" aria-label="生日郵包進度"></nav><span>MADE OF STARDUST & GOOD WISHES <span class="footer-star">✦</span></span></footer>
+  <dialog id="lock" aria-labelledby="lock-title">
+    <form id="unlock">
+      <button type="button" class="dialog-close" aria-label="關閉" id="cancel">×</button>
+      <div class="eyebrow">✧ &nbsp; FOR 10 ONLY &nbsp; ✧</div>
+      <h2 id="lock-title">我們的<em>小暗號</em></h2>
+      <label for="pass">輸入四個繁體字，就能拆信囉。</label>
+      <input id="pass" type="text" autocomplete="off" autofocus required placeholder="在這裡輸入暗號" enterkeyhint="go">
+      <p role="status" id="feedback"></p>
+      <button class="primary">拆開信封 &nbsp; ↗</button>
+    </form>
+  </dialog>
+  <dialog id="card-dialog" aria-labelledby="card-title"><button class="dialog-close" id="close-card" aria-label="關閉紀念卡">×</button><div class="keepsake"><div class="eyebrow">A LITTLE BIRTHDAY KEEPSAKE</div><div class="keepsake-star">✧</div><h2 id="card-title">生日快樂，<span data-name></span></h2><p id="card-quote"></p><div class="mini-stars">✦ · ✧ · ✦ · ✧ · ✦<br>✧ · ✦ · ✧ · ✦ · ✧</div><div id="card-signature"></div><small data-date></small></div><p class="micro">也可以直接截圖，留住這片星空。</p></dialog>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>

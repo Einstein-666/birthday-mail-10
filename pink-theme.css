@@ -1,0 +1,154 @@
+/* 奶油粉 × 蜜桃粉：各場景、插畫與紀念卡使用一致的暖色調。 */
+.sky{background:radial-gradient(ellipse at 48% 48%,#f9d1d380,transparent 57%),radial-gradient(ellipse at 85% 8%,#ffdfca80,transparent 46%),linear-gradient(145deg,#fff8f1,#fff0f2 65%,#fbe7eb)}
+.sky:after{background-image:radial-gradient(1.5px 1.5px at 12% 18%,#c68d9a 90%,transparent),radial-gradient(1px 1px at 79% 33%,#c39a84 90%,transparent),radial-gradient(1px 1px at 32% 75%,#ba8196 90%,transparent),radial-gradient(2px 2px at 85% 82%,#d29c8b 90%,transparent);opacity:.6}
+.grain{opacity:.018}
+.masthead{background:#fffaf744}
+.sound{background:#fffaf780;color:#94616e;border-color:#d8a9b455}
+.music-hint{position:absolute;right:5%;top:78px;max-width:85vw;color:#a87587;font-size:10px;letter-spacing:.5px;z-index:10;pointer-events:none}
+@media(max-width:640px){.music-hint{top:60px;right:22px;font-size:8px}}
+h1{color:#825364;text-shadow:0 2px 0 #fff9f3}
+.subtitle{color:#94707b}
+.orbit{border-color:#cc8b9b4a}
+.orbit-two{border-color:#cc8b9b26}
+.orbit-label{color:#a77a876b}
+.parcel-caption{color:#9b7480}
+.envelope{background:linear-gradient(140deg,#fffdf4,#fff3e8);color:#946074;border-radius:9px;box-shadow:0 24px 55px #b36c7d26,0 4px 14px #b36c7d12}
+.envelope:hover{box-shadow:0 30px 60px #b36c7d33}
+.envelope:after{border-color:#cf9a9c50;border-radius:5px}
+.mail-stripe{border-radius:9px 9px 0 0;background:repeating-linear-gradient(120deg,#de9eab 0 11px,#fff3e8 11px 22px,#edc2b3 22px 33px,#fff3e8 33px 44px)}
+.stamp{border-color:#c28a9a;color:#a5647c;background:#fbe2e55c}
+.postmark{color:#b38b8e;border-color:#d5b4ae}
+.envelope-to{color:#a77f87}
+.envelope-bottom{border-color:#d4aba64f;color:#9d7480}
+.seal{background:linear-gradient(145deg,#d9899f,#bd6682);color:#fff0e8;border-color:#efb5bd;box-shadow:0 3px 8px #b9667b35}
+.floating-star{color:#c58198}
+.primary{background:linear-gradient(120deg,#f2b6c3,#f5c6bd);border-color:#e3a2b0;border-radius:30px;color:#763f54;box-shadow:0 6px 18px #c4779120}
+.primary:hover{background:#f4c0cd;box-shadow:0 8px 22px #c4779130}
+.micro{color:#96727d}
+.text-button{color:#a45c76;border-color:#d4a2b04c}
+footer{color:#a2818b}
+#steps button{background:#c596a351}
+#steps button.active{background:#bf718a}
+.memory{background:#fffaf6a6;border-color:#dfb2bd66;border-radius:16px;box-shadow:0 8px 26px #be859015}
+.memory:hover{border-color:#d594a8}
+.memory img{border-radius:10px;filter:none}
+.memory img.memory-photo{object-fit:contain;background:#fff3ed}
+.inside-envelope{max-width:560px;margin:25px auto 0;padding:13px 22px;border:1px dashed #dbaab955;border-radius:4px 18px 18px;background:#fffaf36b;transform:rotate(-1deg)}
+.inside-envelope>span{font-size:8px;letter-spacing:2px;color:#b18496}
+.inside-envelope p{font:12px/1.9 var(--serif);color:#a27586;margin:5px 0 0;letter-spacing:.5px}
+.all-stars-surprise{font:14px/2 var(--serif);color:#a65d7a;max-width:490px;padding:13px 20px;margin:18px auto;background:#fff9ed;border:1px solid #e8c9b0;border-radius:20px;animation:arrive .6s ease both}
+.signature-name{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dashed #c297a6;padding:5px 0;letter-spacing:1px}
+.signature-name:hover{color:#b65d82}
+.letter .signature-surprise{font:15px/2 var(--serif);color:#aa5d7c;background:#f8e8eb;border-radius:12px;padding:12px 15px;text-align:center;animation:arrive .6s ease both}
+.memory[aria-expanded=true]{background:#fffaf4}
+.memory-label{color:#a47987}
+.memory-copy{color:#8a6874}
+.cake-halo{background:radial-gradient(ellipse,#f5bec45c,transparent 65%)}
+.cake{background:linear-gradient(#e5a8b4 0 25%,#f8d7ca 25% 45%,#e8a8b9 45% 70%,#f8d9cc 70%);box-shadow:inset -18px 0 20px #b5677c18}
+.icing,.cake i{background:#fff3e2}
+.cake>span{color:#9c6075}
+.candle{background:repeating-linear-gradient(120deg,#fff0df 0 7px,#d88fa4 7px 12px)}
+.plate{background:#d8b3c6}
+.wish-label{color:#916775}
+#wish{border-color:#cc94a5;color:#794c5d}
+#wish::placeholder{color:#ad8791}
+.constellation path{stroke:#c3899b70}
+.star-button{color:#b8a8b0;text-shadow:none;filter:none;transition:color .5s,text-shadow .5s,filter .5s}
+.star-button span{color:#a07a87}
+.star-button:hover{color:#b98797}
+.star-button[aria-pressed=true]{color:#eaa43a;text-shadow:0 0 9px #ffe2a7,0 0 22px #efb05299;filter:drop-shadow(0 0 5px #edb35080)}
+.star-button.selected{color:#eea029;text-shadow:0 0 6px #fff8df,0 0 16px #efb052cc;filter:drop-shadow(0 0 9px #efb052aa)}
+.star-message{background:#fffaf43b;border-radius:16px}
+.letter{background:linear-gradient(135deg,#fffbf3,#fff7ee);color:#825e69;border-radius:14px;box-shadow:0 16px 45px #b36c7d1c;border:1px solid #efd8d3}
+.letter-top{color:#af788b;border-color:#dcb7bd66}
+.letter-reveal{color:#ad526d;border-color:#d4a2b0}
+#last-line{color:#ad526d}
+.signature small{color:#a5898c}
+dialog{background:#fff5ef;color:#704a55;border-color:#e6b7c4;border-radius:20px;box-shadow:0 24px 80px #8b4b6533}
+dialog::backdrop{background:#93617155}
+.keepsake{border-color:#d5a2b46b;border-radius:12px;background:radial-gradient(ellipse at 50% 30%,#f7cbd670,transparent)}
+.keepsake p{color:#8a6874}
+/* 一般文字使用箭頭，不呈現文字插入游標；輸入框仍可正常輸入與選取。 */
+body{cursor:default;caret-color:transparent}
+body *{-webkit-user-select:none;user-select:none}
+button,button *,a,a *{cursor:pointer}
+button:disabled,button:disabled *{cursor:default}
+input,textarea,[contenteditable="true"]{cursor:text;caret-color:#9d4e6e;-webkit-user-select:text;user-select:text}
+.cake-stage{isolation:isolate}
+.candle{z-index:4;overflow:visible}
+.flame{z-index:5;opacity:1;visibility:visible;display:block}
+.wish-scene.blown .flame{opacity:0;visibility:hidden}
+.memory{position:relative;display:block;perspective:1000px;min-height:370px;overflow:hidden;padding:10px 10px 20px;isolation:isolate}
+.memory-page{display:block;visibility:hidden;opacity:0;transition:opacity .35s .1s,visibility 0s .18s}
+.memory-cover{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;flex-direction:column;background:linear-gradient(130deg,#fff9ef,#f8dee4);border:1px solid #e9bdc7;border-radius:15px;transform-origin:left center;backface-visibility:hidden;transform:rotateY(0);transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .5s;box-shadow:inset 8px 0 16px #b76d8220;pointer-events:none}
+.memory-cover:before{content:'';position:absolute;inset:12px;border:1px solid #ce99ab50;border-radius:9px}
+.memory-cover:after{content:'';position:absolute;right:0;bottom:0;width:33px;height:33px;background:linear-gradient(135deg,#e8b6c200 48%,#e8b6c280 50%,#fff8f0 54%);border-radius:0 0 15px 0}
+.memory-cover-number{font-size:8px;letter-spacing:3px;color:#b58594}
+.memory-cover-star{font-family:Georgia,serif;font-size:62px;color:#c4869f;line-height:1.6;text-shadow:0 0 25px #f2b9c5}
+.memory-cover-title{font-family:var(--serif);font-size:27px;letter-spacing:4px;color:#966278}
+.memory-cover-hint{font-size:9px;letter-spacing:1px;color:#ac7c8c;margin-top:25px}
+.memory[aria-expanded=true] .memory-cover{transform:rotateY(-155deg);opacity:0}
+.memory[aria-expanded=true] .memory-page{visibility:visible;opacity:1}
+.memory[aria-expanded=true] .memory-copy{animation:none}
+@media(max-width:640px){.memory{display:block;min-height:212px;padding:10px}.memory-page{display:grid;grid-template-columns:88px 1fr;column-gap:14px}.memory-cover{display:grid;grid-template-columns:70px 1fr;grid-template-rows:auto auto auto;text-align:left;padding:32px 26px;column-gap:10px}.memory-cover-number{grid-column:2;font-size:7px}.memory-cover-star{grid-column:1;grid-row:1/4;font-size:48px}.memory-cover-title{grid-column:2;font-size:25px}.memory-cover-hint{grid-column:2;font-size:8px;margin-top:14px}}
+.particle-canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#particle-sky{z-index:0}
+#particle-touch{z-index:24}
+@media(prefers-reduced-motion:reduce){.particle-canvas{display:none}}
+
+/* 燭芯、橘紅外焰與金黃內焰，在淺色背景上保持清楚的輪廓。 */
+.wick{position:absolute;width:3px;height:9px;background:#6e4350;left:5px;top:-7px;border-radius:2px}
+.flame{bottom:66px;left:-5px;width:23px;height:36px;background:linear-gradient(20deg,#ec622f 5%,#ff9c24 48%,#ef8a2c 84%);border:1px solid #dc762e70;box-shadow:0 0 12px #ffb64c99,0 0 28px #ffb64c66,0 0 55px #ffcd7b55;border-radius:75% 25% 65% 35%;animation:flame-dance 1.5s ease-in-out infinite alternate}
+.flame:after{content:'';position:absolute;left:6px;bottom:4px;width:10px;height:20px;border-radius:70% 30% 65% 35%;background:linear-gradient(#fff8c0,#ffd455);box-shadow:0 0 7px #ffe9a8}
+.candle-smoke{position:absolute;left:4px;top:-25px;width:15px;height:34px;border-left:2px solid #ad859380;border-radius:50%;opacity:0;pointer-events:none}
+.wish-scene.blown .candle-smoke{animation:smoke-rise 1.7s ease-out both}
+.cake-halo{animation:halo-breathe 3s ease-in-out infinite alternate}
+
+/* 輕量 CSS 氛圍動畫，裝飾層不攔截點擊。 */
+main,.masthead,footer{position:relative;z-index:1}
+.ambient-effects{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.firefly{position:absolute;left:var(--x);top:var(--y);width:5px;height:5px;border-radius:50%;background:#eeb796;box-shadow:0 0 12px #e9a4b3aa;opacity:0;animation:firefly-float var(--duration) ease-in-out var(--delay) infinite}
+.firefly:nth-child(3n){width:3px;height:3px;background:#cc8fa7}
+.shooting-star{position:absolute;left:75%;top:10%;width:125px;height:2px;background:linear-gradient(90deg,transparent,#d792a4);border-radius:50%;transform:rotate(-32deg);opacity:0;animation:shooting 14s linear infinite}
+.meteor-two{left:50%;top:38%;animation-delay:6s;animation-duration:19s;width:85px}
+.floating-star{animation:star-float 5s ease-in-out infinite}
+.star-b{animation-delay:-2s}.star-c{animation-delay:-3.5s}
+.seal{animation:seal-glow 3.5s ease-in-out infinite}
+.primary{position:relative;overflow:hidden}
+.primary:before{content:'';position:absolute;top:0;left:-65%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#fff8,transparent);transform:skewX(-20deg);animation:button-sheen 7s ease-in-out infinite;pointer-events:none}
+.memory[aria-expanded=true] .memory-copy{animation:arrive .5s ease both}
+.star-button:before{content:'';position:absolute;inset:3px;border:1px solid #efb95f80;border-radius:50%;opacity:0;pointer-events:none}
+.star-button.selected:before{animation:star-ring 2.8s ease-out infinite}
+.constellation.all-lit path{stroke:#dea451bb;stroke-dasharray:5 7;animation:constellation-flow 12s linear infinite}
+.click-sparkle{position:fixed;pointer-events:none;z-index:25;font-size:15px;line-height:1;color:#d691a5;animation:sparkle-burst .9s ease-out both}
+.click-sparkle:nth-child(even){color:#e7ac59}
+.music-panel{position:fixed;right:20px;bottom:20px;z-index:30;width:328px;max-width:calc(100vw - 28px);background:#fff7f1f5;border:1px solid #e6b7c4;border-radius:16px;padding:12px;box-shadow:0 12px 40px #a4667c2b;animation:arrive .5s ease both}
+.music-heading{display:flex;align-items:center;justify-content:space-between;font-size:11px;color:#a45c76;letter-spacing:1px;margin-bottom:9px}
+.music-heading button{background:transparent;border:0;font-size:24px;line-height:1;padding:0 3px;color:#a45c76}
+#music-player iframe{display:block;width:100%;height:202px;border:0;border-radius:9px;background:#f5e5e6}
+#music-player audio{display:block;width:100%;margin:12px 0}
+#music-player video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border:0;border-radius:10px;background:#30202b}
+.music-panel{top:116px;bottom:auto;width:304px}
+.music-tools{display:flex;align-items:center;gap:9px}
+.music-tools #toggle-music{font-size:14px;min-width:22px;min-height:28px}
+.music-heading>span{white-space:nowrap;font-size:10px}
+.music-tools button{min-width:24px;min-height:28px}
+.player-play{display:block;width:100%;padding:10px 8px;background:linear-gradient(120deg,#f2b6c3,#f5c6bd);color:#763f54;border:1px solid #e3a2b0;border-radius:20px;font-size:11px;letter-spacing:1px;margin-top:10px}
+.music-panel.minimized{top:auto;bottom:18px;width:272px;padding:9px 12px}
+.music-panel.minimized .music-heading{margin-bottom:0}
+.music-panel.minimized #music-player,.music-panel.minimized #play-music,.music-panel.minimized #music-status,.music-panel.minimized #music-link{display:none}
+.music-panel p,.music-panel a{font-size:10px;line-height:1.8;color:#906575;margin:8px 0 0}.music-panel a{text-decoration:underline;text-underline-offset:3px}
+@keyframes flame-dance{0%{transform:rotate(-5deg) scale(.95,1)}50%{transform:rotate(3deg) scale(1.03,.95)}100%{transform:rotate(7deg) scale(.94,1.08)}}
+@keyframes smoke-rise{0%{opacity:0;transform:translate(0,5px) scale(.6)}20%{opacity:.65}100%{opacity:0;transform:translate(12px,-50px) scale(1.7)}}
+@keyframes halo-breathe{to{opacity:.55;transform:scale(1.08)}}
+@keyframes firefly-float{0%,100%{opacity:0;transform:translate(0,20px)}35%{opacity:.55}65%{opacity:.3;transform:translate(20px,-45px)}}
+@keyframes shooting{0%,4%{opacity:0;transform:translate(0,0) rotate(-32deg)}6%{opacity:.6}12%,100%{opacity:0;transform:translate(-350px,220px) rotate(-32deg)}}
+@keyframes star-float{50%{transform:translateY(-9px) rotate(9deg);opacity:.6}}
+@keyframes seal-glow{50%{box-shadow:0 3px 8px #b9667b35,0 0 0 7px #d9899f10}}
+@keyframes button-sheen{0%,75%{left:-65%}95%,100%{left:140%}}
+@keyframes star-ring{0%{opacity:.6;transform:scale(.7)}65%,100%{opacity:0;transform:scale(1.65)}}
+@keyframes constellation-flow{to{stroke-dashoffset:-120}}
+@keyframes sparkle-burst{0%{opacity:1;transform:translate(-50%,-50%) scale(.4)}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.1) rotate(60deg)}}
+@media(max-width:1000px){.music-panel{position:relative;top:auto;bottom:auto;right:auto;margin:16px auto -10px;width:304px}.music-panel.minimized{position:sticky;top:10px;bottom:auto;margin:10px 16px 0 auto;width:260px}}
+@media(max-width:640px){.firefly:nth-child(n+11){display:none}}
+@media(prefers-reduced-motion:reduce){.ambient-effects,.click-sparkle{display:none}.star-button.selected:before{display:none}.cake-halo{opacity:1}.wish-scene.blown .candle-smoke{opacity:0}}

@@ -1,0 +1,26 @@
+.waiting #patience,body:not(.inside) #sound,body:not(.inside) #steps{display:none}
+.waiting .intro{padding-top:14px}
+.waiting .parcel-stage{height:285px;margin:6px auto 14px}
+#clock{display:flex;justify-content:center;gap:clamp(6px,2vw,14px)}
+#clock span{width:clamp(60px,17vw,78px);padding:10px 0;border:1px solid #edbdc4;border-radius:16px;background:#fffaf5bf;box-shadow:0 7px 17px #bf647410;font-size:12px;color:#925767}
+#clock b{display:block;font:32px/1.2 Georgia,serif;font-variant-numeric:tabular-nums;color:#a64b69}
+#notice,#feedback{font-size:13px;color:#92425f;line-height:1.7;min-height:1.7em;margin:15px auto}
+#clock.final span:last-child{background:#b95575;color:white}
+#clock.final span:last-child b{color:white}
+#lock{padding:38px 24px 28px;width:min(370px,91vw)}
+#lock h2{font-size:30px;margin:15px 0}
+#pass{display:block;margin:18px auto 0;border:1px solid #dd9aaf;border-radius:14px;width:100%;background:#fffdf9;color:#813652;text-align:center;padding:14px;font-family:inherit;line-height:1.4;font-size:18px;letter-spacing:.15em;user-select:text;-webkit-user-select:text;caret-color:#a84b69;cursor:text}
+#pass:focus{outline:3px solid #eeadc750}
+#pass::placeholder{font-size:15px;letter-spacing:.06em}
+#lock::backdrop{backdrop-filter:blur(7px)}
+@media(prefers-reduced-motion:no-preference){
+.waiting .seal{animation:pulseLove 1.65s ease-in-out infinite}
+@keyframes pulseLove{0%,45%,100%{scale:1}15%,30%{scale:1.18}23%{scale:1.05}}
+}
+@media(max-width:640px){
+.waiting .masthead{height:56px}
+.waiting .parcel-stage{height:268px}
+.waiting .intro{padding:8px 14px 20px}
+.waiting h1{font-size:clamp(30px,8.3vw,38px);margin:12px auto}
+.waiting .subtitle{line-height:1.6}
+}
